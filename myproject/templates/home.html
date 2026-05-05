@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stysheet" href="{%static 'style.css'}"
+</head>
+
+<body>
+    <h1>Food Products</h1>
+
+{% for product in products %}
+    <h3>{{ product.name }}</h3>
+    <p>${{ product.price }}</p>
+{% endfor %}
+
+    <nav>
+        <a href = "{%url 'home'%}">Home</a>
+        <a href = {%url 'cart' %} >Cart</a>
+    </nav>
+</body>
+{%block content %} {%endblock%}
+</html>
